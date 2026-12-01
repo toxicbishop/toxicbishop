@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#19](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/19) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-2. 💪 Opened PR [#19](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/19) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-3. ℹ️ Assigned PR [#19](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/19) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-4. 🎉 Merged PR [#18](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/18) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-5. 💪 Opened PR [#18](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/18) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+1. ❌ Closed PR [#354](https://github.com/toxicbishop/DSA-Study-Hub/pull/354) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+2. ❌ Closed PR [#353](https://github.com/toxicbishop/DSA-Study-Hub/pull/353) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+3. ❌ Closed PR [#352](https://github.com/toxicbishop/DSA-Study-Hub/pull/352) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+4. ❌ Closed PR [#351](https://github.com/toxicbishop/DSA-Study-Hub/pull/351) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+5. ❌ Closed PR [#350](https://github.com/toxicbishop/DSA-Study-Hub/pull/350) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
