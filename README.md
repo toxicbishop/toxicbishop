@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#214](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/214#issuecomment-7382426473) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
-2. 🎉 Merged PR [#355](https://github.com/toxicbishop/DSA-Study-Hub/pull/355) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-3. 💪 Opened PR [#355](https://github.com/toxicbishop/DSA-Study-Hub/pull/355) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-4. ℹ️ Assigned PR [#355](https://github.com/toxicbishop/DSA-Study-Hub/pull/355) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-5. 🗣 Commented on [#125](https://github.com/toxicbishop/Web-Scraper/pull/125#issuecomment-7382609007) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+1. 🗣 Commented on [#123](https://github.com/toxicbishop/Web-Scraper/pull/123#issuecomment-7382609012) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+2. 🗣 Commented on [#208](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/208#issuecomment-7382426184) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
+3. 🗣 Commented on [#259](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/259#issuecomment-7382744042) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
+4. 🗣 Commented on [#122](https://github.com/toxicbishop/Web-Scraper/pull/122#issuecomment-7382652239) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+5. 🗣 Commented on [#126](https://github.com/toxicbishop/Web-Scraper/pull/126#issuecomment-7382609062) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
