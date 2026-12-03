@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#119](https://github.com/toxicbishop/Web-Scraper/pull/119#issuecomment-7382609046) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-2. 🗣 Commented on [#123](https://github.com/toxicbishop/Web-Scraper/pull/123#issuecomment-7382609012) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-3. 🗣 Commented on [#208](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/208#issuecomment-7382426184) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
-4. 🗣 Commented on [#259](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/259#issuecomment-7382744042) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
-5. 🗣 Commented on [#122](https://github.com/toxicbishop/Web-Scraper/pull/122#issuecomment-7382652239) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+1. 🗣 Commented on [#255](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/255#issuecomment-7382745716) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
+2. 🗣 Commented on [#128](https://github.com/toxicbishop/Web-Scraper/pull/128#issuecomment-7382609042) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+3. 🗣 Commented on [#119](https://github.com/toxicbishop/Web-Scraper/pull/119#issuecomment-7382609046) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+4. 🗣 Commented on [#123](https://github.com/toxicbishop/Web-Scraper/pull/123#issuecomment-7382609012) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+5. 🗣 Commented on [#208](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/208#issuecomment-7382426184) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
