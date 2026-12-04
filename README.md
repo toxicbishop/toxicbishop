@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#27](https://github.com/toxicbishop/markdroid/pull/27) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
-2. ❌ Closed PR [#266](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/266) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
-3. ❌ Closed PR [#265](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/265) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
-4. ❌ Closed PR [#263](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/263) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
-5. ❌ Closed PR [#264](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/264) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
+1. 🎉 Merged PR [#332](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/332) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
+2. 💪 Opened PR [#332](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/332) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
+3. 🎉 Merged PR [#153](https://github.com/toxicbishop/TradeLab/pull/153) in [toxicbishop/TradeLab](https://github.com/toxicbishop/TradeLab)
+4. 🗣 Commented on [#145](https://github.com/abhintr2006/RESQLINK/pull/145#issuecomment-7418885210) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
+5. ❌ Closed PR [#146](https://github.com/abhintr2006/RESQLINK/pull/146) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
