@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#332](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/332) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
-2. 💪 Opened PR [#332](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/332) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
-3. 🎉 Merged PR [#153](https://github.com/toxicbishop/TradeLab/pull/153) in [toxicbishop/TradeLab](https://github.com/toxicbishop/TradeLab)
-4. 🗣 Commented on [#145](https://github.com/abhintr2006/RESQLINK/pull/145#issuecomment-7418885210) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
-5. ❌ Closed PR [#146](https://github.com/abhintr2006/RESQLINK/pull/146) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
+1. ❌ Closed PR [#46](https://github.com/toxicbishop/VITAL-Health-App-Kotlin/pull/46) in [toxicbishop/VITAL-Health-App-Kotlin](https://github.com/toxicbishop/VITAL-Health-App-Kotlin)
+2. ❌ Closed PR [#47](https://github.com/toxicbishop/VITAL-Health-App-Kotlin/pull/47) in [toxicbishop/VITAL-Health-App-Kotlin](https://github.com/toxicbishop/VITAL-Health-App-Kotlin)
+3. ❌ Closed PR [#48](https://github.com/toxicbishop/VITAL-Health-App-Kotlin/pull/48) in [toxicbishop/VITAL-Health-App-Kotlin](https://github.com/toxicbishop/VITAL-Health-App-Kotlin)
+4. ❌ Closed PR [#49](https://github.com/toxicbishop/VITAL-Health-App-Kotlin/pull/49) in [toxicbishop/VITAL-Health-App-Kotlin](https://github.com/toxicbishop/VITAL-Health-App-Kotlin)
+5. ❌ Closed PR [#46](https://github.com/toxicbishop/Weather-ascii/pull/46) in [toxicbishop/Weather-ascii](https://github.com/toxicbishop/Weather-ascii)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
