@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#39](https://github.com/toxicbishop/nanoGPT/pull/39) in [toxicbishop/nanoGPT](https://github.com/toxicbishop/nanoGPT)
-2. ❌ Closed PR [#38](https://github.com/toxicbishop/nanoGPT/pull/38) in [toxicbishop/nanoGPT](https://github.com/toxicbishop/nanoGPT)
-3. ❌ Closed PR [#26](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/26) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-4. ❌ Closed PR [#180](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/180) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
-5. ❌ Closed PR [#179](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/179) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+1. ❌ Closed PR [#92](https://github.com/toxicbishop/Stay-Buddy/pull/92) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+2. ❌ Closed PR [#81](https://github.com/toxicbishop/Stay-Buddy/pull/81) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+3. ❌ Closed PR [#90](https://github.com/toxicbishop/Stay-Buddy/pull/90) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+4. ❌ Closed PR [#89](https://github.com/toxicbishop/Stay-Buddy/pull/89) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+5. ❌ Closed PR [#88](https://github.com/toxicbishop/Stay-Buddy/pull/88) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
