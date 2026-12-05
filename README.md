@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#356](https://github.com/toxicbishop/DSA-Study-Hub/pull/356) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-2. ℹ️ Assigned PR [#356](https://github.com/toxicbishop/DSA-Study-Hub/pull/356) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-3. 💪 Opened PR [#356](https://github.com/toxicbishop/DSA-Study-Hub/pull/356) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-4. 🗣 Commented on [#142](https://github.com/abhintr2006/RESQLINK/pull/142#issuecomment-7418882275) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
-5. ❌ Closed PR [#46](https://github.com/toxicbishop/VITAL-Health-App-Kotlin/pull/46) in [toxicbishop/VITAL-Health-App-Kotlin](https://github.com/toxicbishop/VITAL-Health-App-Kotlin)
+1. ❌ Closed PR [#180](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/180) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+2. ❌ Closed PR [#179](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/179) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+3. ❌ Closed PR [#178](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/178) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+4. ❌ Closed PR [#177](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/177) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+5. ❌ Closed PR [#176](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/176) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
