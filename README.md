@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#139](https://github.com/toxicbishop/Web-Scraper/pull/139#issuecomment-7477102394) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-2. 🗣 Commented on [#138](https://github.com/toxicbishop/Web-Scraper/pull/138#issuecomment-7477188288) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-3. 🗣 Commented on [#130](https://github.com/toxicbishop/Web-Scraper/pull/130#issuecomment-7477065378) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-4. 🗣 Commented on [#138](https://github.com/toxicbishop/Web-Scraper/pull/138#issuecomment-7477089182) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-5. 🗣 Commented on [#138](https://github.com/toxicbishop/Web-Scraper/pull/138#issuecomment-7477101521) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+1. 🗣 Commented on [#33](https://github.com/toxicbishop/8-Bit-UI/pull/33#issuecomment-7484601660) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+2. 🗣 Commented on [#34](https://github.com/toxicbishop/8-Bit-UI/pull/34#issuecomment-7484586139) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+3. ❌ Closed PR [#30](https://github.com/toxicbishop/8-Bit-UI/pull/30) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+4. ❌ Closed PR [#29](https://github.com/toxicbishop/8-Bit-UI/pull/29) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+5. ❌ Closed PR [#28](https://github.com/toxicbishop/8-Bit-UI/pull/28) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
