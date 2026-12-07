@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#33](https://github.com/toxicbishop/8-Bit-UI/pull/33#issuecomment-7484601660) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-2. 🗣 Commented on [#34](https://github.com/toxicbishop/8-Bit-UI/pull/34#issuecomment-7484586139) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-3. ❌ Closed PR [#30](https://github.com/toxicbishop/8-Bit-UI/pull/30) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-4. ❌ Closed PR [#29](https://github.com/toxicbishop/8-Bit-UI/pull/29) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-5. ❌ Closed PR [#28](https://github.com/toxicbishop/8-Bit-UI/pull/28) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+1. 🚀 Published release [Version 1.0.0](https://github.com/toxicbishop/8-Bit-UI/releases/tag/v1.0.0) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+2. 🗣 Commented on [#31](https://github.com/toxicbishop/8-Bit-UI/pull/31#issuecomment-7484610283) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+3. ℹ️ Assigned PR [#32](https://github.com/toxicbishop/8-Bit-UI/pull/32) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+4. 🗣 Commented on [#28](https://github.com/toxicbishop/8-Bit-UI/pull/28#issuecomment-7484729423) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+5. ℹ️ Reopened PR [#28](https://github.com/toxicbishop/8-Bit-UI/pull/28) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
