@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#32](https://github.com/toxicbishop/8-Bit-UI/pull/32#issuecomment-7484611649) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-2. 🗣 Commented on [#31](https://github.com/toxicbishop/8-Bit-UI/pull/31#issuecomment-7484617297) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-3. 🗣 Commented on [#32](https://github.com/toxicbishop/8-Bit-UI/pull/32#issuecomment-7485008985) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-4. 🗣 Commented on [#32](https://github.com/toxicbishop/8-Bit-UI/pull/32#issuecomment-7484720590) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-5. 🗣 Commented on [#28](https://github.com/toxicbishop/8-Bit-UI/pull/28#issuecomment-7484734794) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
+1. 🗣 Commented on [#201](https://github.com/Aryan-Kumar-91/Neotic/pull/201#issuecomment-7577017914) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+2. 🗣 Commented on [#201](https://github.com/Aryan-Kumar-91/Neotic/pull/201#issuecomment-7576970503) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+3. ℹ️ Assigned PR [#201](https://github.com/Aryan-Kumar-91/Neotic/pull/201) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+4. 🗣 Commented on [#200](https://github.com/Aryan-Kumar-91/Neotic/pull/200#issuecomment-7576956416) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+5. 🗣 Commented on [#200](https://github.com/Aryan-Kumar-91/Neotic/pull/200#issuecomment-7576894860) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
