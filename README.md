@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#77](https://github.com/Ashvinigowda/civictracker/pull/77#issuecomment-7577665684) in [Ashvinigowda/civictracker](https://github.com/Ashvinigowda/civictracker)
-2. ❌ Closed PR [#85](https://github.com/Ashvinigowda/civictracker/pull/85) in [Ashvinigowda/civictracker](https://github.com/Ashvinigowda/civictracker)
-3. 🗣 Commented on [#85](https://github.com/Ashvinigowda/civictracker/pull/85#issuecomment-7577633101) in [Ashvinigowda/civictracker](https://github.com/Ashvinigowda/civictracker)
-4. ❌ Closed PR [#362](https://github.com/toxicbishop/DSA-Study-Hub/pull/362) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-5. 🗣 Commented on [#362](https://github.com/toxicbishop/DSA-Study-Hub/pull/362#issuecomment-7577304438) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+1. 🚀 Published release [CivicTrack AI v1.0.0](https://github.com/Ashvinigowda/civictracker/releases/tag/v1.0.0) in [Ashvinigowda/civictracker](https://github.com/Ashvinigowda/civictracker)
+2. 🗣 Commented on [#77](https://github.com/Ashvinigowda/civictracker/pull/77#issuecomment-7577665684) in [Ashvinigowda/civictracker](https://github.com/Ashvinigowda/civictracker)
+3. ❌ Closed PR [#85](https://github.com/Ashvinigowda/civictracker/pull/85) in [Ashvinigowda/civictracker](https://github.com/Ashvinigowda/civictracker)
+4. 🗣 Commented on [#85](https://github.com/Ashvinigowda/civictracker/pull/85#issuecomment-7577633101) in [Ashvinigowda/civictracker](https://github.com/Ashvinigowda/civictracker)
+5. ❌ Closed PR [#362](https://github.com/toxicbishop/DSA-Study-Hub/pull/362) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
