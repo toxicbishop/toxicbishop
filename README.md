@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#367](https://github.com/toxicbishop/DSA-Study-Hub/pull/367) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-2. 💪 Opened PR [#367](https://github.com/toxicbishop/DSA-Study-Hub/pull/367) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-3. ℹ️ Assigned PR [#28](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/28) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-4. ℹ️ Assigned PR [#27](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/27) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-5. 🚀 Published release [CivicTrack AI v1.0.0](https://github.com/Ashvinigowda/civictracker/releases/tag/v1.0.0) in [Ashvinigowda/civictracker](https://github.com/Ashvinigowda/civictracker)
+1. 🎉 Merged PR [#367](https://github.com/toxicbishop/DSA-Study-Hub/pull/367) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+2. ℹ️ Assigned PR [#367](https://github.com/toxicbishop/DSA-Study-Hub/pull/367) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+3. 💪 Opened PR [#367](https://github.com/toxicbishop/DSA-Study-Hub/pull/367) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+4. ℹ️ Assigned PR [#28](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/28) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+5. ℹ️ Assigned PR [#27](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/27) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
