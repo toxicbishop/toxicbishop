@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#367](https://github.com/toxicbishop/DSA-Study-Hub/pull/367) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-2. ℹ️ Assigned PR [#367](https://github.com/toxicbishop/DSA-Study-Hub/pull/367) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-3. 💪 Opened PR [#367](https://github.com/toxicbishop/DSA-Study-Hub/pull/367) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-4. ℹ️ Assigned PR [#28](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/28) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-5. ℹ️ Assigned PR [#27](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/27) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+1. ℹ️ Assigned PR [#91](https://github.com/toxicbishop/Crypt-Vault/pull/91) in [toxicbishop/Crypt-Vault](https://github.com/toxicbishop/Crypt-Vault)
+2. 🗣 Commented on [#340](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/340#issuecomment-7666135488) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
+3. 🗣 Commented on [#340](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/340#issuecomment-7666114785) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
+4. 🎉 Merged PR [#368](https://github.com/toxicbishop/DSA-Study-Hub/pull/368) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+5. ℹ️ Assigned PR [#368](https://github.com/toxicbishop/DSA-Study-Hub/pull/368) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
