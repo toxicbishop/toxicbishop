@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#206](https://github.com/Aryan-Kumar-91/Neotic/pull/206) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
-2. 🗣 Commented on [#206](https://github.com/Aryan-Kumar-91/Neotic/pull/206#issuecomment-7666773123) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
-3. ❌ Closed PR [#205](https://github.com/Aryan-Kumar-91/Neotic/pull/205) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
-4. 🗣 Commented on [#205](https://github.com/Aryan-Kumar-91/Neotic/pull/205#issuecomment-7666772275) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
-5. ❌ Closed PR [#204](https://github.com/Aryan-Kumar-91/Neotic/pull/204) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+1. ℹ️ Assigned PR [#183](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/183) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+2. 🗣 Commented on [#183](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/183#issuecomment-7667083984) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+3. 🗣 Commented on [#183](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/183#issuecomment-7667049985) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+4. ❌ Closed PR [#182](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/182) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+5. 🗣 Commented on [#182](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/182#issuecomment-7667040310) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
