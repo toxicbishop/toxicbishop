@@ -199,11 +199,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#91](https://github.com/toxicbishop/Crypt-Vault/pull/91) in [toxicbishop/Crypt-Vault](https://github.com/toxicbishop/Crypt-Vault)
-2. 🗣 Commented on [#340](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/340#issuecomment-7666135488) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
-3. 🗣 Commented on [#340](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/340#issuecomment-7666114785) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
-4. 🎉 Merged PR [#368](https://github.com/toxicbishop/DSA-Study-Hub/pull/368) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-5. ℹ️ Assigned PR [#368](https://github.com/toxicbishop/DSA-Study-Hub/pull/368) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+1. ❌ Closed PR [#206](https://github.com/Aryan-Kumar-91/Neotic/pull/206) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+2. 🗣 Commented on [#206](https://github.com/Aryan-Kumar-91/Neotic/pull/206#issuecomment-7666773123) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+3. ❌ Closed PR [#205](https://github.com/Aryan-Kumar-91/Neotic/pull/205) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+4. 🗣 Commented on [#205](https://github.com/Aryan-Kumar-91/Neotic/pull/205#issuecomment-7666772275) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+5. ❌ Closed PR [#204](https://github.com/Aryan-Kumar-91/Neotic/pull/204) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
