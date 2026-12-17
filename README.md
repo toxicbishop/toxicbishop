@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#7](https://github.com/toxicbishop/VITAL-Health-App-Flutter/pull/7) in [toxicbishop/VITAL-Health-App-Flutter](https://github.com/toxicbishop/VITAL-Health-App-Flutter)
-2. 🎉 Merged PR [#33](https://github.com/toxicbishop/Student-Marks-Management/pull/33) in [toxicbishop/Student-Marks-Management](https://github.com/toxicbishop/Student-Marks-Management)
-3. 💪 Opened PR [#33](https://github.com/toxicbishop/Student-Marks-Management/pull/33) in [toxicbishop/Student-Marks-Management](https://github.com/toxicbishop/Student-Marks-Management)
-4. ℹ️ Assigned PR [#33](https://github.com/toxicbishop/Student-Marks-Management/pull/33) in [toxicbishop/Student-Marks-Management](https://github.com/toxicbishop/Student-Marks-Management)
-5. ❌ Closed PR [#32](https://github.com/toxicbishop/Student-Marks-Management/pull/32) in [toxicbishop/Student-Marks-Management](https://github.com/toxicbishop/Student-Marks-Management)
+1. 🎉 Merged PR [#7](https://github.com/toxicbishop/VITAL-Health-App-Flutter/pull/7) in [toxicbishop/VITAL-Health-App-Flutter](https://github.com/toxicbishop/VITAL-Health-App-Flutter)
+2. 💪 Opened PR [#7](https://github.com/toxicbishop/VITAL-Health-App-Flutter/pull/7) in [toxicbishop/VITAL-Health-App-Flutter](https://github.com/toxicbishop/VITAL-Health-App-Flutter)
+3. 🎉 Merged PR [#33](https://github.com/toxicbishop/Student-Marks-Management/pull/33) in [toxicbishop/Student-Marks-Management](https://github.com/toxicbishop/Student-Marks-Management)
+4. 💪 Opened PR [#33](https://github.com/toxicbishop/Student-Marks-Management/pull/33) in [toxicbishop/Student-Marks-Management](https://github.com/toxicbishop/Student-Marks-Management)
+5. ℹ️ Assigned PR [#33](https://github.com/toxicbishop/Student-Marks-Management/pull/33) in [toxicbishop/Student-Marks-Management](https://github.com/toxicbishop/Student-Marks-Management)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
