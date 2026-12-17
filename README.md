@@ -139,7 +139,8 @@
         <img src="https://img.shields.io/badge/INSAT--3D-000000?style=flat-square&logoColor=00E5FF" />
         <img src="https://img.shields.io/badge/Sentinel--5P-000000?style=flat-square&logoColor=00E5FF" />
       </p>
-      <a href="https://github.com/toxicbishop/VayuDrishti"><img src="https://img.shields.io/badge/View_Repo-000000?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>
+      <a href="https://github.com/toxicbishop/VayuDrishti"><img src="https://img.shields.io/badge/View_Repo-000000?style=for-the-badge&logo=github&logoColor=00E5FF" /></a>&nbsp;
+      <a href="https://vayu-drishti-one.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=00E5FF" /></a>
     </td>
   </tr>
 </table>
