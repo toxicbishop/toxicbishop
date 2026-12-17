@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#32](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/32) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-2. ❌ Closed PR [#30](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/30) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-3. ❌ Closed PR [#31](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/31) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-4. ❌ Closed PR [#29](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/29) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-5. ❌ Closed PR [#45](https://github.com/toxicbishop/VayuDrishti/pull/45) in [toxicbishop/VayuDrishti](https://github.com/toxicbishop/VayuDrishti)
+1. ℹ️ Assigned PR [#2](https://github.com/toxicbishop/Youtube-DB/pull/2) in [toxicbishop/Youtube-DB](https://github.com/toxicbishop/Youtube-DB)
+2. ℹ️ Assigned PR [#1](https://github.com/toxicbishop/Youtube-DB/pull/1) in [toxicbishop/Youtube-DB](https://github.com/toxicbishop/Youtube-DB)
+3. 🗣 Commented on [#97](https://github.com/toxicbishop/Stay-Buddy/pull/97#issuecomment-7806556171) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+4. ❌ Closed PR [#96](https://github.com/toxicbishop/Stay-Buddy/pull/96) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+5. 🗣 Commented on [#96](https://github.com/toxicbishop/Stay-Buddy/pull/96#issuecomment-7806549198) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
