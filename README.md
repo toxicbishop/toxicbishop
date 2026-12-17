@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#383](https://github.com/toxicbishop/DSA-Study-Hub/pull/383) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-2. 🗣 Commented on [#383](https://github.com/toxicbishop/DSA-Study-Hub/pull/383#issuecomment-7721860681) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-3. ℹ️ Assigned PR [#183](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/183) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
-4. 🗣 Commented on [#183](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/183#issuecomment-7667083984) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
-5. 🗣 Commented on [#183](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/183#issuecomment-7667049985) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+1. ❌ Closed PR [#148](https://github.com/toxicbishop/Web-Scraper/pull/148) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+2. ❌ Closed PR [#146](https://github.com/toxicbishop/Web-Scraper/pull/146) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+3. ❌ Closed PR [#147](https://github.com/toxicbishop/Web-Scraper/pull/147) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+4. ❌ Closed PR [#145](https://github.com/toxicbishop/Web-Scraper/pull/145) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+5. ❌ Closed PR [#144](https://github.com/toxicbishop/Web-Scraper/pull/144) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
