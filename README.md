@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#161](https://github.com/toxicbishop/TradeLab/pull/161) in [toxicbishop/TradeLab](https://github.com/toxicbishop/TradeLab)
-2. ❌ Closed PR [#148](https://github.com/toxicbishop/Web-Scraper/pull/148) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-3. ❌ Closed PR [#146](https://github.com/toxicbishop/Web-Scraper/pull/146) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-4. ❌ Closed PR [#147](https://github.com/toxicbishop/Web-Scraper/pull/147) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-5. ❌ Closed PR [#145](https://github.com/toxicbishop/Web-Scraper/pull/145) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+1. ❌ Closed PR [#32](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/32) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+2. ❌ Closed PR [#30](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/30) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+3. ❌ Closed PR [#31](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/31) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+4. ❌ Closed PR [#29](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/29) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+5. ❌ Closed PR [#45](https://github.com/toxicbishop/VayuDrishti/pull/45) in [toxicbishop/VayuDrishti](https://github.com/toxicbishop/VayuDrishti)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
