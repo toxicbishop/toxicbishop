@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Reopened PR [#92](https://github.com/toxicbishop/Crypt-Vault/pull/92) in [toxicbishop/Crypt-Vault](https://github.com/toxicbishop/Crypt-Vault)
-2. ❌ Closed PR [#92](https://github.com/toxicbishop/Crypt-Vault/pull/92) in [toxicbishop/Crypt-Vault](https://github.com/toxicbishop/Crypt-Vault)
-3. 🎉 Merged PR [#7](https://github.com/toxicbishop/VITAL-Health-App-Flutter/pull/7) in [toxicbishop/VITAL-Health-App-Flutter](https://github.com/toxicbishop/VITAL-Health-App-Flutter)
-4. 💪 Opened PR [#7](https://github.com/toxicbishop/VITAL-Health-App-Flutter/pull/7) in [toxicbishop/VITAL-Health-App-Flutter](https://github.com/toxicbishop/VITAL-Health-App-Flutter)
-5. 🎉 Merged PR [#33](https://github.com/toxicbishop/Student-Marks-Management/pull/33) in [toxicbishop/Student-Marks-Management](https://github.com/toxicbishop/Student-Marks-Management)
+1. 🗣 Commented on [#106](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/106#issuecomment-7843421203) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
+2. ❌ Closed PR [#107](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/107) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
+3. 🗣 Commented on [#107](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/107#issuecomment-7843404323) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
+4. ❌ Closed PR [#104](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/104) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
+5. 🗣 Commented on [#104](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/104#issuecomment-7843401888) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
