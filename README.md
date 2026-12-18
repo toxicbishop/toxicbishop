@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#106](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/106#issuecomment-7843421203) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
-2. ❌ Closed PR [#107](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/107) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
-3. 🗣 Commented on [#107](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/107#issuecomment-7843404323) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
-4. ❌ Closed PR [#104](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/104) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
-5. 🗣 Commented on [#104](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/104#issuecomment-7843401888) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
+1. ❌ Closed PR [#30](https://github.com/toxicbishop/markdroid/pull/30) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
+2. ❌ Closed PR [#28](https://github.com/toxicbishop/markdroid/pull/28) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
+3. ❌ Closed PR [#29](https://github.com/toxicbishop/markdroid/pull/29) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
+4. ❌ Closed PR [#40](https://github.com/toxicbishop/nanoGPT/pull/40) in [toxicbishop/nanoGPT](https://github.com/toxicbishop/nanoGPT)
+5. ❌ Closed PR [#69](https://github.com/toxicbishop/Mac-Portfolio/pull/69) in [toxicbishop/Mac-Portfolio](https://github.com/toxicbishop/Mac-Portfolio)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
