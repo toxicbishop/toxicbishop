@@ -204,7 +204,7 @@
 2. ❌ Closed PR [#28](https://github.com/toxicbishop/markdroid/pull/28) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
 3. ❌ Closed PR [#29](https://github.com/toxicbishop/markdroid/pull/29) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
 4. ❌ Closed PR [#40](https://github.com/toxicbishop/nanoGPT/pull/40) in [toxicbishop/nanoGPT](https://github.com/toxicbishop/nanoGPT)
-5. ❌ Closed PR [#69](https://github.com/toxicbishop/Mac-Portfolio/pull/69) in [toxicbishop/Mac-Portfolio](https://github.com/toxicbishop/Mac-Portfolio)
+5. 🗣 Commented on [#106](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML/pull/106#issuecomment-7843421203) in [toxicbishop/Brain-Tumor-Prediction-ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
