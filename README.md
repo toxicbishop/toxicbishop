@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#276](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/276#issuecomment-7860412408) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
-2. 🗣 Commented on [#274](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/274#issuecomment-7860412113) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
-3. 🗣 Commented on [#273](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/273#issuecomment-7860411769) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
-4. 🗣 Commented on [#271](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/271#issuecomment-7860411401) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
-5. ❌ Closed PR [#30](https://github.com/toxicbishop/markdroid/pull/30) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
+1. 🗣 Commented on [#26](https://github.com/toxicbishop/Portfolio-2/pull/26#issuecomment-7884483926) in [toxicbishop/Portfolio-2](https://github.com/toxicbishop/Portfolio-2)
+2. 🗣 Commented on [#276](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/276#issuecomment-7860412408) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
+3. 🗣 Commented on [#274](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/274#issuecomment-7860412113) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
+4. 🗣 Commented on [#273](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/273#issuecomment-7860411769) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
+5. 🗣 Commented on [#271](https://github.com/Mohammed0572/bengaluru-cost-explorer/pull/271#issuecomment-7860411401) in [Mohammed0572/bengaluru-cost-explorer](https://github.com/Mohammed0572/bengaluru-cost-explorer)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
