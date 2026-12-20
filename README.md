@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#347](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/347#issuecomment-7885067281) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
-2. 🗣 Commented on [#347](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/347#issuecomment-7885052950) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
-3. 🗣 Commented on [#345](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/345#issuecomment-7885052607) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
-4. 🗣 Commented on [#347](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/347#issuecomment-7885040028) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
-5. 🗣 Commented on [#345](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/345#issuecomment-7885039397) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
+1. 🗣 Commented on [#100](https://github.com/toxicbishop/Stay-Buddy/pull/100#issuecomment-7885304756) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+2. ❌ Closed PR [#101](https://github.com/toxicbishop/Stay-Buddy/pull/101) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+3. 🗣 Commented on [#101](https://github.com/toxicbishop/Stay-Buddy/pull/101#issuecomment-7885290368) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+4. ❌ Closed PR [#11](https://github.com/toxicbishop/VITAL-Health-App-Flutter/pull/11) in [toxicbishop/VITAL-Health-App-Flutter](https://github.com/toxicbishop/VITAL-Health-App-Flutter)
+5. ❌ Closed PR [#10](https://github.com/toxicbishop/VITAL-Health-App-Flutter/pull/10) in [toxicbishop/VITAL-Health-App-Flutter](https://github.com/toxicbishop/VITAL-Health-App-Flutter)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
