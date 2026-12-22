@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#43](https://github.com/toxicbishop/8-Bit-UI/pull/43) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-2. 🗣 Commented on [#43](https://github.com/toxicbishop/8-Bit-UI/pull/43#issuecomment-7932506048) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-3. 🗣 Commented on [#43](https://github.com/toxicbishop/8-Bit-UI/pull/43#issuecomment-7918516110) in [toxicbishop/8-Bit-UI](https://github.com/toxicbishop/8-Bit-UI)
-4. ❌ Closed PR [#395](https://github.com/toxicbishop/DSA-Study-Hub/pull/395) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
-5. 🗣 Commented on [#395](https://github.com/toxicbishop/DSA-Study-Hub/pull/395#issuecomment-7917673632) in [toxicbishop/DSA-Study-Hub](https://github.com/toxicbishop/DSA-Study-Hub)
+1. 🎉 Merged PR [#155](https://github.com/toxicbishop/Web-Scraper/pull/155) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+2. 💪 Opened PR [#155](https://github.com/toxicbishop/Web-Scraper/pull/155) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+3. ❌ Closed PR [#154](https://github.com/toxicbishop/Web-Scraper/pull/154) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+4. 🗣 Commented on [#150](https://github.com/toxicbishop/Web-Scraper/pull/150#issuecomment-7932699331) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+5. 🗣 Commented on [#153](https://github.com/toxicbishop/Web-Scraper/pull/153#issuecomment-7932692935) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
