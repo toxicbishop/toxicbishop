@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [(Android Pre-Release)](https://github.com/abhintr2006/RESQLINK/releases/tag/v0.2.0-dev.1) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
-2. 🎉 Merged PR [#155](https://github.com/toxicbishop/Web-Scraper/pull/155) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-3. 💪 Opened PR [#155](https://github.com/toxicbishop/Web-Scraper/pull/155) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-4. ❌ Closed PR [#154](https://github.com/toxicbishop/Web-Scraper/pull/154) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
-5. 🗣 Commented on [#150](https://github.com/toxicbishop/Web-Scraper/pull/150#issuecomment-7932699331) in [toxicbishop/Web-Scraper](https://github.com/toxicbishop/Web-Scraper)
+1. ❌ Closed PR [#166](https://github.com/abhintr2006/RESQLINK/pull/166) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
+2. 🗣 Commented on [#166](https://github.com/abhintr2006/RESQLINK/pull/166#issuecomment-8019962996) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
+3. ❌ Closed PR [#165](https://github.com/abhintr2006/RESQLINK/pull/165) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
+4. 🗣 Commented on [#165](https://github.com/abhintr2006/RESQLINK/pull/165#issuecomment-8019961726) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
+5. ❌ Closed PR [#164](https://github.com/abhintr2006/RESQLINK/pull/164) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
