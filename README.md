@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#33](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/33) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-2. ℹ️ Assigned PR [#34](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/34) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-3. ℹ️ Assigned PR [#35](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/35) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-4. 🚀 Published release [v0.2.0-dev.2 - RESQLINK Citizen Lifeline (Developer Preview)](https://github.com/abhintr2006/RESQLINK/releases/tag/v0.2.0-dev.2) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
-5. ❌ Closed PR [#166](https://github.com/abhintr2006/RESQLINK/pull/166) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
+1. 🎉 Merged PR [#36](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/36) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+2. 💪 Opened PR [#36](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/36) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+3. ℹ️ Assigned PR [#33](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/33) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+4. ℹ️ Assigned PR [#34](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/34) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+5. ℹ️ Assigned PR [#35](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/35) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
