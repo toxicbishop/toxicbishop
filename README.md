@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#36](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/36) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-2. 💪 Opened PR [#36](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/36) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-3. ℹ️ Assigned PR [#33](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/33) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-4. ℹ️ Assigned PR [#34](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/34) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
-5. ℹ️ Assigned PR [#35](https://github.com/toxicbishop/CodeClash-LeaderBoard/pull/35) in [toxicbishop/CodeClash-LeaderBoard](https://github.com/toxicbishop/CodeClash-LeaderBoard)
+1. 🗣 Commented on [#243](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/243#issuecomment-8110043823) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
+2. ❌ Closed PR [#244](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/244) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
+3. 🗣 Commented on [#244](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/244#issuecomment-8109999159) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
+4. ❌ Closed PR [#242](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/242) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
+5. 🗣 Commented on [#242](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/242#issuecomment-8109998163) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
