@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#243](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/243#issuecomment-8110043823) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
-2. ❌ Closed PR [#244](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/244) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
-3. 🗣 Commented on [#244](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/244#issuecomment-8109999159) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
-4. ❌ Closed PR [#242](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/242) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
-5. 🗣 Commented on [#242](https://github.com/Mohammed0572/Multimodel-Voting-System/pull/242#issuecomment-8109998163) in [Mohammed0572/Multimodel-Voting-System](https://github.com/Mohammed0572/Multimodel-Voting-System)
+1. ❌ Closed PR [#104](https://github.com/toxicbishop/Stay-Buddy/pull/104) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+2. 🗣 Commented on [#104](https://github.com/toxicbishop/Stay-Buddy/pull/104#issuecomment-8208792933) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+3. ❌ Closed PR [#103](https://github.com/toxicbishop/Stay-Buddy/pull/103) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+4. ❌ Closed PR [#352](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/352) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
+5. 🗣 Commented on [#352](https://github.com/toxicbishop/KSSEM-College-ERP-System/pull/352#issuecomment-8208789668) in [toxicbishop/KSSEM-College-ERP-System](https://github.com/toxicbishop/KSSEM-College-ERP-System)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
