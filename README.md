@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#15](https://github.com/toxicbishop/nestwise-workspace-operations/pull/15#issuecomment-8209575717) in [toxicbishop/nestwise-workspace-operations](https://github.com/toxicbishop/nestwise-workspace-operations)
-2. 🗣 Commented on [#33](https://github.com/toxicbishop/markdroid/pull/33#issuecomment-8209574523) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
-3. 🗣 Commented on [#32](https://github.com/toxicbishop/markdroid/pull/32#issuecomment-8209574033) in [toxicbishop/markdroid](https://github.com/toxicbishop/markdroid)
-4. 🗣 Commented on [#111](https://github.com/toxicbishop/Stay-Buddy/pull/111#issuecomment-8209573581) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
-5. 🗣 Commented on [#109](https://github.com/toxicbishop/Stay-Buddy/pull/109#issuecomment-8209573047) in [toxicbishop/Stay-Buddy](https://github.com/toxicbishop/Stay-Buddy)
+1. ❌ Closed PR [#16](https://github.com/toxicbishop/AutoDoc/pull/16) in [toxicbishop/AutoDoc](https://github.com/toxicbishop/AutoDoc)
+2. 🗣 Commented on [#16](https://github.com/toxicbishop/AutoDoc/pull/16#issuecomment-8210683348) in [toxicbishop/AutoDoc](https://github.com/toxicbishop/AutoDoc)
+3. ❌ Closed PR [#15](https://github.com/toxicbishop/AutoDoc/pull/15) in [toxicbishop/AutoDoc](https://github.com/toxicbishop/AutoDoc)
+4. 🗣 Commented on [#15](https://github.com/toxicbishop/AutoDoc/pull/15#issuecomment-8210682202) in [toxicbishop/AutoDoc](https://github.com/toxicbishop/AutoDoc)
+5. ❌ Closed PR [#13](https://github.com/toxicbishop/AutoDoc/pull/13) in [toxicbishop/AutoDoc](https://github.com/toxicbishop/AutoDoc)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
