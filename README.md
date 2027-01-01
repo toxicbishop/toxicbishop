@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#177](https://github.com/abhintr2006/RESQLINK/pull/177) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
-2. 🗣 Commented on [#177](https://github.com/abhintr2006/RESQLINK/pull/177#issuecomment-8243143828) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
-3. ❌ Closed PR [#176](https://github.com/abhintr2006/RESQLINK/pull/176) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
-4. 🗣 Commented on [#176](https://github.com/abhintr2006/RESQLINK/pull/176#issuecomment-8243142893) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
-5. ❌ Closed PR [#174](https://github.com/abhintr2006/RESQLINK/pull/174) in [abhintr2006/RESQLINK](https://github.com/abhintr2006/RESQLINK)
+1. ❌ Closed PR [#209](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/209) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+2. ❌ Closed PR [#210](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/210) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+3. ❌ Closed PR [#208](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/208) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+4. ❌ Closed PR [#207](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/207) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
+5. ❌ Closed PR [#206](https://github.com/toxicbishop/IPL-Winner-Prediction/pull/206) in [toxicbishop/IPL-Winner-Prediction](https://github.com/toxicbishop/IPL-Winner-Prediction)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
