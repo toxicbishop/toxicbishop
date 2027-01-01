@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#34](https://github.com/abhintr2006/lorebook/pull/34) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
-2. ℹ️ Assigned PR [#34](https://github.com/abhintr2006/lorebook/pull/34) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
-3. 🎉 Merged PR [#32](https://github.com/abhintr2006/lorebook/pull/32) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
-4. 💪 Opened PR [#32](https://github.com/abhintr2006/lorebook/pull/32) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
-5. ℹ️ Assigned PR [#32](https://github.com/abhintr2006/lorebook/pull/32) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
+1. 🎉 Merged PR [#39](https://github.com/abhintr2006/lorebook/pull/39) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
+2. 💪 Opened PR [#39](https://github.com/abhintr2006/lorebook/pull/39) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
+3. ℹ️ Assigned PR [#39](https://github.com/abhintr2006/lorebook/pull/39) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
+4. 🎉 Merged PR [#34](https://github.com/abhintr2006/lorebook/pull/34) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
+5. 💪 Opened PR [#34](https://github.com/abhintr2006/lorebook/pull/34) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
