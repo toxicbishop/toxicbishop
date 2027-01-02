@@ -200,11 +200,11 @@
 <h3>⚡ Recent Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#39](https://github.com/abhintr2006/lorebook/pull/39) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
-2. 💪 Opened PR [#39](https://github.com/abhintr2006/lorebook/pull/39) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
-3. ℹ️ Assigned PR [#39](https://github.com/abhintr2006/lorebook/pull/39) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
-4. 🎉 Merged PR [#34](https://github.com/abhintr2006/lorebook/pull/34) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
-5. 💪 Opened PR [#34](https://github.com/abhintr2006/lorebook/pull/34) in [abhintr2006/lorebook](https://github.com/abhintr2006/lorebook)
+1. ❌ Closed PR [#222](https://github.com/Aryan-Kumar-91/Neotic/pull/222) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+2. ❌ Closed PR [#221](https://github.com/Aryan-Kumar-91/Neotic/pull/221) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+3. ❌ Closed PR [#220](https://github.com/Aryan-Kumar-91/Neotic/pull/220) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+4. ❌ Closed PR [#219](https://github.com/Aryan-Kumar-91/Neotic/pull/219) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
+5. ❌ Closed PR [#218](https://github.com/Aryan-Kumar-91/Neotic/pull/218) in [Aryan-Kumar-91/Neotic](https://github.com/Aryan-Kumar-91/Neotic)
 <!--END_SECTION:activity-->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
